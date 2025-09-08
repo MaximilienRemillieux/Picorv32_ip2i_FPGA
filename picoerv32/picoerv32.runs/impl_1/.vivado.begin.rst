@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado" Owner="vlsi" Host="VIVADO-Ubuntu-24P04-64b" Pid="10318" HostCore="3" HostMemory="6067384">
+    </Process>
+</ProcessHandle>
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado" Owner="vlsi" Host="VIVADO-Ubuntu-24P04-64b" Pid="11961" HostCore="3" HostMemory="6067384">
+    </Process>
+</ProcessHandle>
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado" Owner="vlsi" Host="VIVADO-Ubuntu-24P04-64b" Pid="14732" HostCore="3" HostMemory="6067384">
+    </Process>
+</ProcessHandle>
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado" Owner="vlsi" Host="VIVADO-Ubuntu-24P04-64b" Pid="3561" HostCore="3" HostMemory="6067392">
+    </Process>
+</ProcessHandle>
+<?xml version="1.0"?>
+<ProcessHandle Version="1" Minor="0">
+    <Process Command="vivado" Owner="vlsi" Host="VIVADO-Ubuntu-24P04-64b" Pid="5596" HostCore="3" HostMemory="6067392">
+    </Process>
+</ProcessHandle>

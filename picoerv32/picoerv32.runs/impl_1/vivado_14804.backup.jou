@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2024.2 (64-bit)
+# SW Build 5239630 on Fri Nov 08 22:34:34 MST 2024
+# IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+# SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+# Start of session at: Mon Jul 21 10:04:31 2025
+# Process ID         : 14804
+# Current directory  : /home/vlsi/soc/picorv32_1/picoerv32/picoerv32.runs/impl_1
+# Command line       : vivado -log system.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source system.tcl -notrace
+# Log file           : /home/vlsi/soc/picorv32_1/picoerv32/picoerv32.runs/impl_1/system.vdi
+# Journal file       : /home/vlsi/soc/picorv32_1/picoerv32/picoerv32.runs/impl_1/vivado.jou
+# Running On         : VIVADO-Ubuntu-24P04-64b
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 24.04.2 LTS
+# Processor Detail   : Intel(R) Core(TM) i3-7100 CPU @ 3.90GHz
+# CPU Frequency      : 3912.016 MHz
+# CPU Physical cores : 3
+# CPU Logical cores  : 3
+# Host memory        : 6213 MB
+# Swap memory        : 0 MB
+# Total Virtual      : 6213 MB
+# Available Virtual  : 1731 MB
+#-----------------------------------------------------------
+source system.tcl -notrace
